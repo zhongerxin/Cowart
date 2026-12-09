@@ -6,12 +6,6 @@ The repository also conforms to [Agent Plugins v1.0.0](https://agent-plugins.org
 
 中文说明: [README.md](README.md)
 
-## Try Cowart on the Web
-
-**No installation required—start creating right away.**
-
-Open [**cowart.jiqiren.ai**](https://cowart.jiqiren.ai/) in the Codex built-in browser, sign in to enter the canvas, and start creating.
-
 ## Features
 
 - Open Cowart from global navigation and use the host's pin control to keep it in the sidebar. The sidebar opens a single canvas in the system Documents/Cowart folder directly, with no folder picker.
